@@ -1,0 +1,14 @@
+{
+  "name": "luxury-car-rental",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"cd backend && node server.js\" \"cd frontend && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express-rate-limit": "^8.7.6"
+  }
+}
