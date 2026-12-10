@@ -17,7 +17,7 @@ import {
   ArrowLeft,
 } from 'lucide-react';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = 'https://luxury-car-rental-production.up.railway.app';
 
 interface CarItem {
   id: string;
